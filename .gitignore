@@ -1,0 +1,15 @@
+# Google API Kimliği
+credentials.json
+
+# Veritabanı Şifreleri
+.env
+
+# Sanal Ortam
+venv/
+
+# Python Ön Bellek Dosyaları
+__pycache__/
+*.pyc
+
+# Ürettiğimiz Ham Veriler
+*.csv
